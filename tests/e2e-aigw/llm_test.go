@@ -13,7 +13,7 @@ import (
 	"github.com/openai/openai-go"
 	"github.com/openai/openai-go/option"
 
-	internaltesting "github.com/envoyproxy/ai-gateway/internal/testing"
+	internaltesting "github.com/envoyproxy/ai-gateway/dataplane/testing"
 )
 
 func TestAIGWRun_LLM(t *testing.T) {

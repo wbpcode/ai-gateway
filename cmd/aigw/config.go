@@ -15,7 +15,7 @@ import (
 
 	"github.com/a8m/envsubst"
 
-	"github.com/envoyproxy/ai-gateway/internal/autoconfig"
+	"github.com/envoyproxy/ai-gateway/dataplane/autoconfig"
 )
 
 // readConfig returns the configuration as a string from the given path,

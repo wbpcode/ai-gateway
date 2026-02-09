@@ -33,7 +33,7 @@ import (
 	kyaml "sigs.k8s.io/yaml"
 
 	aigv1a1 "github.com/envoyproxy/ai-gateway/api/v1alpha1"
-	"github.com/envoyproxy/ai-gateway/internal/controller"
+	"github.com/envoyproxy/ai-gateway/dataplane/controller"
 )
 
 // translate reads the input files, collects the AI Gateway custom resources,

@@ -17,7 +17,7 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/envoyproxy/ai-gateway/internal/autoconfig"
+	"github.com/envoyproxy/ai-gateway/dataplane/autoconfig"
 )
 
 // proxyStdioMCPServers runs the configured stdio MCP servers and starts a Streamable HTTP proxy

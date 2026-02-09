@@ -14,7 +14,7 @@ import (
 	"time"
 
 	"github.com/envoyproxy/ai-gateway/cmd/extproc/mainlib"
-	"github.com/envoyproxy/ai-gateway/internal/pprof"
+	"github.com/envoyproxy/ai-gateway/dataplane/pprof"
 )
 
 func main() {

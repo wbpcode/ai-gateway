@@ -12,7 +12,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/envoyproxy/ai-gateway/internal/json"
+	"github.com/envoyproxy/ai-gateway/dataplane/json"
 )
 
 // Cassette is an HTTP interaction recording.

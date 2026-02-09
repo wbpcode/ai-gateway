@@ -38,9 +38,9 @@ import (
 	gwapiv1a2 "sigs.k8s.io/gateway-api/apis/v1alpha2"
 
 	aigv1a1 "github.com/envoyproxy/ai-gateway/api/v1alpha1"
-	"github.com/envoyproxy/ai-gateway/internal/controller"
-	"github.com/envoyproxy/ai-gateway/internal/internalapi"
-	internaltesting "github.com/envoyproxy/ai-gateway/internal/testing"
+	"github.com/envoyproxy/ai-gateway/dataplane/controller"
+	"github.com/envoyproxy/ai-gateway/dataplane/internalapi"
+	internaltesting "github.com/envoyproxy/ai-gateway/dataplane/testing"
 	testsinternal "github.com/envoyproxy/ai-gateway/tests/internal"
 )
 

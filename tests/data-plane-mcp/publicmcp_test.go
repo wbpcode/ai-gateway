@@ -16,9 +16,9 @@ import (
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 	"github.com/stretchr/testify/require"
 
-	"github.com/envoyproxy/ai-gateway/internal/filterapi"
-	"github.com/envoyproxy/ai-gateway/internal/json"
-	"github.com/envoyproxy/ai-gateway/internal/version"
+	"github.com/envoyproxy/ai-gateway/dataplane/filterapi"
+	"github.com/envoyproxy/ai-gateway/dataplane/json"
+	"github.com/envoyproxy/ai-gateway/dataplane/version"
 	"github.com/envoyproxy/ai-gateway/tests/internal/dataplaneenv"
 )
 

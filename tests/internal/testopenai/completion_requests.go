@@ -6,7 +6,7 @@
 package testopenai
 
 import (
-	"github.com/envoyproxy/ai-gateway/internal/apischema/openai"
+	"github.com/envoyproxy/ai-gateway/dataplane/apischema/openai"
 )
 
 // CompletionCassettes returns a slice of all cassettes for the /completions endpoint.

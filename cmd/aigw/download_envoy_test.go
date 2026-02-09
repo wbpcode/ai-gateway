@@ -15,7 +15,7 @@ import (
 	"github.com/stretchr/testify/require"
 	func_e_api "github.com/tetratelabs/func-e/api"
 
-	internaltesting "github.com/envoyproxy/ai-gateway/internal/testing"
+	internaltesting "github.com/envoyproxy/ai-gateway/dataplane/testing"
 )
 
 func Test_downloadEnvoy(t *testing.T) {

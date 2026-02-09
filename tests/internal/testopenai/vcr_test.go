@@ -20,7 +20,7 @@ import (
 	"gopkg.in/dnaeon/go-vcr.v4/pkg/cassette"
 	"gopkg.in/yaml.v3" //nolint:depguard // Testing that this specific library works with Duration fields.
 
-	"github.com/envoyproxy/ai-gateway/internal/json"
+	"github.com/envoyproxy/ai-gateway/dataplane/json"
 )
 
 // gzipJSON compresses a JSON string for testing.

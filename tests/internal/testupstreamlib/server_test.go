@@ -23,7 +23,7 @@ import (
 	"github.com/openai/openai-go"
 	"github.com/stretchr/testify/require"
 
-	"github.com/envoyproxy/ai-gateway/internal/json"
+	"github.com/envoyproxy/ai-gateway/dataplane/json"
 )
 
 func Test_main(t *testing.T) {

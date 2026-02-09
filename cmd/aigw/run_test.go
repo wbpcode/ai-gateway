@@ -22,9 +22,9 @@ import (
 	"github.com/tetratelabs/func-e/api"
 	gwapiv1 "sigs.k8s.io/gateway-api/apis/v1"
 
-	"github.com/envoyproxy/ai-gateway/internal/filterapi"
-	internaltesting "github.com/envoyproxy/ai-gateway/internal/testing"
-	"github.com/envoyproxy/ai-gateway/internal/version"
+	"github.com/envoyproxy/ai-gateway/dataplane/filterapi"
+	internaltesting "github.com/envoyproxy/ai-gateway/dataplane/testing"
+	"github.com/envoyproxy/ai-gateway/dataplane/version"
 )
 
 // TestRun verifies that the main run function starts up correctly without making any actual requests.

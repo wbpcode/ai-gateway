@@ -16,9 +16,9 @@ import (
 	metricsv1 "go.opentelemetry.io/proto/otlp/metrics/v1"
 	tracev1 "go.opentelemetry.io/proto/otlp/trace/v1"
 
-	"github.com/envoyproxy/ai-gateway/internal/json"
-	internaltesting "github.com/envoyproxy/ai-gateway/internal/testing"
-	"github.com/envoyproxy/ai-gateway/internal/testing/testotel"
+	"github.com/envoyproxy/ai-gateway/dataplane/json"
+	internaltesting "github.com/envoyproxy/ai-gateway/dataplane/testing"
+	"github.com/envoyproxy/ai-gateway/dataplane/testing/testotel"
 	"github.com/envoyproxy/ai-gateway/tests/internal/testopenai"
 )
 

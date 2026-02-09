@@ -14,7 +14,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/envoyproxy/ai-gateway/internal/xdg"
+	"github.com/envoyproxy/ai-gateway/dataplane/xdg"
 )
 
 func newTempDirectories(t *testing.T) *xdg.Directories {

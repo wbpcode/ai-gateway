@@ -12,7 +12,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/envoyproxy/ai-gateway/internal/xdg"
+	"github.com/envoyproxy/ai-gateway/dataplane/xdg"
 )
 
 // runOpts are the options for the run command.

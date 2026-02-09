@@ -20,6 +20,6 @@ exclude:
     - api/v1alpha1/client/
     # They are test-only libraries.
     - tests/internal/
-    - internal/testing/
+    - dataplane/testing/
     # TODO: Remove this exclusion.
-    - internal/controller/controller.go
+    - dataplane/controller/controller.go

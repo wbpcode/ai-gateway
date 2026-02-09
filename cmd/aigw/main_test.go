@@ -17,7 +17,7 @@ import (
 	"github.com/stretchr/testify/require"
 	"k8s.io/utils/ptr"
 
-	internaltesting "github.com/envoyproxy/ai-gateway/internal/testing"
+	internaltesting "github.com/envoyproxy/ai-gateway/dataplane/testing"
 )
 
 func Test_doMain(t *testing.T) {

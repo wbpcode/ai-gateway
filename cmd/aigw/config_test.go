@@ -12,8 +12,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/envoyproxy/ai-gateway/internal/autoconfig"
-	internaltesting "github.com/envoyproxy/ai-gateway/internal/testing"
+	"github.com/envoyproxy/ai-gateway/dataplane/autoconfig"
+	internaltesting "github.com/envoyproxy/ai-gateway/dataplane/testing"
 )
 
 var testMcpServers = &autoconfig.MCPServers{

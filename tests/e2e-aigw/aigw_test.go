@@ -19,7 +19,7 @@ import (
 	"github.com/stretchr/testify/require"
 	"github.com/tetratelabs/func-e/experimental/admin"
 
-	internaltesting "github.com/envoyproxy/ai-gateway/internal/testing"
+	internaltesting "github.com/envoyproxy/ai-gateway/dataplane/testing"
 )
 
 var (

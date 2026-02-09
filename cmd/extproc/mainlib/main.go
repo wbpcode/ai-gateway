@@ -26,15 +26,15 @@ import (
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/health/grpc_health_v1"
 
-	"github.com/envoyproxy/ai-gateway/internal/endpointspec"
-	"github.com/envoyproxy/ai-gateway/internal/extproc"
-	"github.com/envoyproxy/ai-gateway/internal/filterapi"
-	"github.com/envoyproxy/ai-gateway/internal/internalapi"
-	"github.com/envoyproxy/ai-gateway/internal/mcpproxy"
-	"github.com/envoyproxy/ai-gateway/internal/metrics"
-	"github.com/envoyproxy/ai-gateway/internal/requestheaderattrs"
-	"github.com/envoyproxy/ai-gateway/internal/tracing"
-	"github.com/envoyproxy/ai-gateway/internal/version"
+	"github.com/envoyproxy/ai-gateway/dataplane/endpointspec"
+	"github.com/envoyproxy/ai-gateway/dataplane/extproc"
+	"github.com/envoyproxy/ai-gateway/dataplane/filterapi"
+	"github.com/envoyproxy/ai-gateway/dataplane/internalapi"
+	"github.com/envoyproxy/ai-gateway/dataplane/mcpproxy"
+	"github.com/envoyproxy/ai-gateway/dataplane/metrics"
+	"github.com/envoyproxy/ai-gateway/dataplane/requestheaderattrs"
+	"github.com/envoyproxy/ai-gateway/dataplane/tracing"
+	"github.com/envoyproxy/ai-gateway/dataplane/version"
 )
 
 // extProcFlags is the struct that holds the flags passed to the external processor.

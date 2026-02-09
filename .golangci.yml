@@ -30,9 +30,9 @@ linters:
             - pkg: k8s.io/utils/pointer
               desc: use k8s.io/utils/ptr instead
             - pkg: encoding/json
-              desc: use github.com/envoyproxy/ai-gateway/internal/json instead
+              desc: use github.com/envoyproxy/ai-gateway/dataplane/json instead
             - pkg: github.com/bytedance/sonic
-              desc: use github.com/envoyproxy/ai-gateway/internal/json instead
+              desc: use github.com/envoyproxy/ai-gateway/dataplane/json instead
     govet:
       disable:
         - fieldalignment
@@ -63,7 +63,7 @@ linters:
           alias: $1$2
         - pkg: k8s.io/apimachinery/pkg/api/errors
           alias: apierrors
-        - pkg: github.com/envoyproxy/ai-gateway/internal/testing
+        - pkg: github.com/envoyproxy/ai-gateway/dataplane/testing
           alias: internaltesting
         - pkg: github.com/envoyproxy/go-control-plane/envoy/config/cluster/v3
           alias: clusterv3

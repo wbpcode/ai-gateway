@@ -18,7 +18,7 @@ import (
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 	"github.com/stretchr/testify/require"
 
-	internaltesting "github.com/envoyproxy/ai-gateway/internal/testing"
+	internaltesting "github.com/envoyproxy/ai-gateway/dataplane/testing"
 )
 
 var (

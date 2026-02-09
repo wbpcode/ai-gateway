@@ -18,8 +18,8 @@ import (
 	"github.com/stretchr/testify/require"
 	"sigs.k8s.io/yaml"
 
-	"github.com/envoyproxy/ai-gateway/internal/filterapi"
-	"github.com/envoyproxy/ai-gateway/internal/version"
+	"github.com/envoyproxy/ai-gateway/dataplane/filterapi"
+	"github.com/envoyproxy/ai-gateway/dataplane/version"
 	"github.com/envoyproxy/ai-gateway/tests/internal/testupstreamlib"
 )
 

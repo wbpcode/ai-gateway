@@ -17,10 +17,10 @@ import (
 	ctrl "sigs.k8s.io/controller-runtime"
 
 	"github.com/envoyproxy/ai-gateway/cmd/extproc/mainlib"
-	"github.com/envoyproxy/ai-gateway/internal/autoconfig"
-	"github.com/envoyproxy/ai-gateway/internal/json"
-	"github.com/envoyproxy/ai-gateway/internal/version"
-	"github.com/envoyproxy/ai-gateway/internal/xdg"
+	"github.com/envoyproxy/ai-gateway/dataplane/autoconfig"
+	"github.com/envoyproxy/ai-gateway/dataplane/json"
+	"github.com/envoyproxy/ai-gateway/dataplane/version"
+	"github.com/envoyproxy/ai-gateway/dataplane/xdg"
 )
 
 type (

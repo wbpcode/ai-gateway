@@ -8,8 +8,8 @@ package testopenai
 import (
 	"k8s.io/utils/ptr"
 
-	"github.com/envoyproxy/ai-gateway/internal/apischema/openai"
-	"github.com/envoyproxy/ai-gateway/internal/json"
+	"github.com/envoyproxy/ai-gateway/dataplane/apischema/openai"
+	"github.com/envoyproxy/ai-gateway/dataplane/json"
 )
 
 // ChatCassettes returns a slice of all cassettes for chat completions.

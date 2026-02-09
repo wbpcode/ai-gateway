@@ -21,11 +21,11 @@ import (
 	commonv1 "go.opentelemetry.io/proto/otlp/common/v1"
 	tracev1 "go.opentelemetry.io/proto/otlp/trace/v1"
 
-	"github.com/envoyproxy/ai-gateway/internal/filterapi"
-	"github.com/envoyproxy/ai-gateway/internal/json"
-	internaltesting "github.com/envoyproxy/ai-gateway/internal/testing"
-	"github.com/envoyproxy/ai-gateway/internal/testing/testotel"
-	"github.com/envoyproxy/ai-gateway/internal/version"
+	"github.com/envoyproxy/ai-gateway/dataplane/filterapi"
+	"github.com/envoyproxy/ai-gateway/dataplane/json"
+	internaltesting "github.com/envoyproxy/ai-gateway/dataplane/testing"
+	"github.com/envoyproxy/ai-gateway/dataplane/testing/testotel"
+	"github.com/envoyproxy/ai-gateway/dataplane/version"
 	"github.com/envoyproxy/ai-gateway/tests/internal/dataplaneenv"
 	"github.com/envoyproxy/ai-gateway/tests/internal/testmcp"
 )

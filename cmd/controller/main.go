@@ -30,10 +30,10 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/log/zap"
 	"sigs.k8s.io/controller-runtime/pkg/webhook"
 
-	"github.com/envoyproxy/ai-gateway/internal/controller"
-	"github.com/envoyproxy/ai-gateway/internal/extensionserver"
-	"github.com/envoyproxy/ai-gateway/internal/internalapi"
-	"github.com/envoyproxy/ai-gateway/internal/pprof"
+	"github.com/envoyproxy/ai-gateway/dataplane/controller"
+	"github.com/envoyproxy/ai-gateway/dataplane/extensionserver"
+	"github.com/envoyproxy/ai-gateway/dataplane/internalapi"
+	"github.com/envoyproxy/ai-gateway/dataplane/pprof"
 )
 
 type flags struct {

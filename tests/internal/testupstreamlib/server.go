@@ -24,8 +24,8 @@ import (
 	"github.com/tidwall/gjson"
 	"golang.org/x/exp/rand"
 
-	"github.com/envoyproxy/ai-gateway/internal/internalapi"
-	"github.com/envoyproxy/ai-gateway/internal/json"
+	"github.com/envoyproxy/ai-gateway/dataplane/internalapi"
+	"github.com/envoyproxy/ai-gateway/dataplane/json"
 )
 
 // Server is a test upstream server that responds with the expected content and headers.

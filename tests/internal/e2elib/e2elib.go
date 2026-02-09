@@ -26,8 +26,8 @@ import (
 	"github.com/stretchr/testify/require"
 	"golang.org/x/sync/singleflight"
 
-	"github.com/envoyproxy/ai-gateway/internal/json"
-	internaltesting "github.com/envoyproxy/ai-gateway/internal/testing"
+	"github.com/envoyproxy/ai-gateway/dataplane/json"
+	internaltesting "github.com/envoyproxy/ai-gateway/dataplane/testing"
 	testsinternal "github.com/envoyproxy/ai-gateway/tests/internal"
 )
 

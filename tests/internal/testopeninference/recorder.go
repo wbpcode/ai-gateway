@@ -26,8 +26,8 @@ import (
 	"google.golang.org/protobuf/encoding/protojson"
 	"google.golang.org/protobuf/proto"
 
-	"github.com/envoyproxy/ai-gateway/internal/apischema/openai"
-	"github.com/envoyproxy/ai-gateway/internal/json"
+	"github.com/envoyproxy/ai-gateway/dataplane/apischema/openai"
+	"github.com/envoyproxy/ai-gateway/dataplane/json"
 	"github.com/envoyproxy/ai-gateway/tests/internal/testopenai"
 )
 

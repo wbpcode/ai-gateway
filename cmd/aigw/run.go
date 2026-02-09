@@ -35,11 +35,11 @@ import (
 	gwapiv1 "sigs.k8s.io/gateway-api/apis/v1"
 	"sigs.k8s.io/yaml"
 
-	"github.com/envoyproxy/ai-gateway/internal/controller"
-	"github.com/envoyproxy/ai-gateway/internal/extensionserver"
-	"github.com/envoyproxy/ai-gateway/internal/filterapi"
-	"github.com/envoyproxy/ai-gateway/internal/internalapi"
-	"github.com/envoyproxy/ai-gateway/internal/xdg"
+	"github.com/envoyproxy/ai-gateway/dataplane/controller"
+	"github.com/envoyproxy/ai-gateway/dataplane/extensionserver"
+	"github.com/envoyproxy/ai-gateway/dataplane/filterapi"
+	"github.com/envoyproxy/ai-gateway/dataplane/internalapi"
+	"github.com/envoyproxy/ai-gateway/dataplane/xdg"
 )
 
 // This is the template for the Envoy Gateway configuration where PLACEHOLDER_TMPDIR will be replaced with the temporary

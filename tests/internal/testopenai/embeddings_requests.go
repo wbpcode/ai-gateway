@@ -10,7 +10,7 @@ import (
 
 	"k8s.io/utils/ptr"
 
-	"github.com/envoyproxy/ai-gateway/internal/apischema/openai"
+	"github.com/envoyproxy/ai-gateway/dataplane/apischema/openai"
 )
 
 // EmbeddingsCassettes returns a slice of all cassettes for embeddings.
